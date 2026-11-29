@@ -14,7 +14,7 @@ TRACKED_TITLES = [
     "The Notes Addon: AI and Notes Companion",
     "The Focus Addon",
     "Placeholder",
-    "The Frameless Addon",
+    "The Frameless Addon (Under Repair)",
     "The Widget Addon",
 ]
 
