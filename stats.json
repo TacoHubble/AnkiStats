@@ -1,12 +1,13 @@
 {
-  "total_downloads": 9340,
+  "total_downloads": 9536,
   "breakdown": {
     "DirectEdit": 330,
-    "Gamepad/Controller Mapper": 2361,
-    "Generic-to-Brand Names (With AnkiMobile/AnkiDroid Support)": 5756,
+    "Gamepad/Controller Mapper": 2363,
+    "Generic-to-Brand Names (With AnkiMobile/AnkiDroid Support)": 5757,
     "Placeholder": 125,
     "The Focus Addon": 186,
+    "The Frameless Addon": 190,
     "The Notes Addon: AI and Notes Companion": 277,
-    "The Widget Addon": 305
+    "The Widget Addon": 308
   }
 }
